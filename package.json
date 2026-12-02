@@ -15,29 +15,40 @@
   "dependencies": {
     "@supabase/supabase-js": "2.98.0",
     "lucide-react": "0.575.0",
-    "next": "16.2.6",
+    "next": "16.4.6",
     "react": "19.2.3",
     "react-dom": "19.2.3",
-    "zod": "3.24.2"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@types/node": "22.13.10",
     "@types/react": "19.0.10",
     "@types/react-dom": "19.0.4",
     "eslint": "9.39.1",
-    "eslint-config-next": "16.2.6",
+    "eslint-config-next": "16.4.6",
     "typescript": "5.8.2"
   },
   "pnpm": {
     "overrides": {
-      "brace-expansion@<2.0.0": "1.1.13",
-      "brace-expansion@>=4.0.0 <5.0.5": "5.0.5",
+      "brace-expansion@<2.0.0": "1.1.22",
       "flatted": "3.4.2",
       "picomatch@<4.0.0": "2.3.2",
       "picomatch@>=4.0.0 <4.0.4": "4.0.4",
-      "postcss": "8.5.10",
+      "postcss": "8.5.34",
       "tar": "7.5.11",
-      "ws": "8.20.1"
+      "ws": "8.23.1",
+      "brace-expansion@>=4.0.0 <5.0.12": "5.1.2",
+      "cross-spawn@>=7 <7.1.0": "7.1.0",
+      "js-yaml@>=4 <4.3.2": "4.3.2",
+      "source-map-js@<1.2.2": "1.2.2",
+      "sharp@<0.35.5": "0.35.6",
+      "nanoid@>=3 <3.3.18": "3.3.18",
+      "browserslist@<4.28.7": "4.29.6",
+      "baseline-browser-mapping@<2.11.0": "2.11.41",
+      "@babel/core@>=7 <7.29.6": "7.29.6",
+      "zod@>=4 <4.6.6": "4.6.7",
+      "minimatch@>=7 <11.0.8": "11.0.10",
+      "browserslist>electron-to-chromium": "1.5.496"
     }
   }
 }
